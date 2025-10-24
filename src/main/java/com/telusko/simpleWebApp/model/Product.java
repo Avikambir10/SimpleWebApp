@@ -1,13 +1,17 @@
 package com.telusko.simpleWebApp.model;
 
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
 import lombok.AllArgsConstructor;
 import lombok.Data;
+import org.springframework.stereotype.Component;
 
-//C:\Program Files\Eclipse Adoptium\jdk-21.0.8.9-hotspot\
-@Data
-@AllArgsConstructor
+
+@Component
+@Entity
 public class Product {
 
+    @Id
     private int prodId;
     private String prodName;
     private int price;
@@ -45,13 +49,4 @@ public class Product {
         this.prodId = prodId;
     }
 
-
-//    @Override
-//    public String toString() {
-//        return "Product{" +
-//                "prodId=" + prodId +
-//                ", prodName='" + prodName + '\'' +
-//                ", price=" + price +
-//                '}';
-//    }
 }
